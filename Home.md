@@ -1,0 +1,2 @@
+# Welcome to the Activity Planner wiki!
+This page will be updated as the development progresses. Currently this wiki is not a very high priority since the application does not have a lot going for it. I will most likely update this page during the end of development when the application has been thoroughly polished.
